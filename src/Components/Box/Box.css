@@ -1,0 +1,12 @@
+.box{
+    width: 335px;
+    height: 200px;
+    text-align: center;
+    border: 2px solid #003AAA;
+}
+.box:hover{
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    box-shadow: 0 0 5px 1px #003AAA;
+}

@@ -1,0 +1,30 @@
+.result{
+    width: 380px;
+    height: 200px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: white;
+    color: #003AAA;
+    flex-direction: column;
+    border: 2px solid #003AAA;
+}
+.result button{
+    background: #003AAA;
+    color: white;
+    font: bold;
+    border: 2px solid white;
+}
+.result button:hover{
+    background: white;
+    border: 2px solid white;
+    color: #003AAA;
+}
+.result:hover{
+    background: #003AAA;
+    color: white;
+    transition: all 0.5s ease;
+}

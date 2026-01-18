@@ -1,0 +1,33 @@
+.card {
+    width: 250px;
+    height: 320px;
+    text-align: center;
+    border: 1px solid #003AAA;
+    border-radius: 10px;
+}
+
+.card-img {
+    background: #003AAA21;
+    width: 100%;
+    height: 180px;
+}
+
+.card:hover {
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.25);
+    border: 1px solid #003AAA;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-text {
+    padding-top: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+.card-imgs {
+    margin-top: 20px;
+    width: 150px;
+    height: 150px;
+}

@@ -1,0 +1,30 @@
+.blog{
+    width: 420px;
+    height: 440px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+    box-sizing: border-box;
+    text-align: left;
+    color: #003AAA;
+}
+.blog img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.blog h3{
+    font-size: 23px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.blog p{
+    font-size: 16px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.blog:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transition: 0.3s;
+}

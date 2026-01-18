@@ -1,0 +1,29 @@
+.author{
+    display: flex;
+    flex-direction: column;
+    width: 570px;
+    margin: 0 15px;
+    border: 1px solid #003AAA;
+    padding: 20px;
+    border-radius: 10px;
+}
+.author_shax{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.author_shax img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.author_n{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+.author:hover{
+    box-shadow: 0 0 10px 10px rgba(21, 35, 142, 0.1);
+    transition: 0.3s;
+}
